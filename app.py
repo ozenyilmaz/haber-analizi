@@ -1,5 +1,5 @@
 # =====================================================================
-# Türkçe Haber Duygu Analizi - Streamlit Arayüzü
+# Türkçe Haber Duygu Analizi  Streamlit Arayüzü
 # Çalıştırma:  streamlit run app.py
 # Gereken dosya: aynı klasörde `duygu_modeli.joblib` (Colab'da Hücre 4 üretir)
 # =====================================================================
